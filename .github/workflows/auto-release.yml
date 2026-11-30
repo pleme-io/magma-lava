@@ -4,8 +4,15 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      bump-type:
+        description: "patch | minor | major"
+        required: false
+        default: patch
 
 jobs:
   release:
     uses: pleme-io/substrate/.github/workflows/cargo-auto-release.yml@main
+    with:
+      bump-type: ${{ inputs.bump-type || 'patch' }}
     secrets: inherit
