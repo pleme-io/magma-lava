@@ -1,17 +1,12 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "c3669a645bdfb98c6698d08f8277d252deb9cdcabc1691957f85cfb37870c14b",
+  "cargo_lock_sha256": "9b537d752ad73b302c286d7e0753b24a9467728041ba60f2911d9ea79d4b7fdb",
   "manifest_sha256": {
-    "Cargo.toml": "09a9c81e7f0959dff8119d3985d2bdde087d41eec72e0726d6b106d8f70f2214"
+    "Cargo.toml": "147378616c6077c9992af19bcaa1c028e91e1a9b5b1e88bd0d96cd8bc8be9642"
   },
   "target_resolves": {
     "base": {
-      "arrayref-0.3.9": {
-        "runtime_dependencies": [],
-        "build_dependencies": [],
-        "features": []
-      },
-      "arrayvec-0.7.8": {
+      "arrayvec-0.7.9": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -21,11 +16,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "cc-1.4.1": {
+      "cc-1.12.0": {
         "runtime_dependencies": [
           {
             "name": "find_msvc_tools",
-            "package_key": "find-msvc-tools-0.1.10",
+            "package_key": "find-msvc-tools-0.1.16",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -47,7 +42,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "cfg-if-1.0.4": {
+      "cfg-if-1.0.5": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -104,9 +99,20 @@
           "windows-link"
         ]
       },
-      "constant_time_eq-0.4.2": {
+      "constant_time_eq-0.6.2": {
         "runtime_dependencies": [],
-        "build_dependencies": [],
+        "build_dependencies": [
+          {
+            "name": "rustversion",
+            "package_key": "rustversion-1.0.23",
+            "kind": "build",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "host"
+          }
+        ],
         "features": [
           "std"
         ]
@@ -116,17 +122,22 @@
         "build_dependencies": [],
         "features": []
       },
-      "equivalent-1.0.2": {
+      "equivalent-1.0.3": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
       },
-      "find-msvc-tools-0.1.10": {
+      "find-msvc-tools-0.1.16": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
       },
-      "gen-macros-0.1.34": {
+      "foldhash-0.2.0": {
+        "runtime_dependencies": [],
+        "build_dependencies": [],
+        "features": []
+      },
+      "gen-macros-0.1.59": {
         "runtime_dependencies": [
           {
             "name": "proc_macro2",
@@ -165,11 +176,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "gen-platform-0.1.34": {
+      "gen-platform-0.1.59": {
         "runtime_dependencies": [
           {
             "name": "gen_macros",
-            "package_key": "gen-macros-0.1.34",
+            "package_key": "gen-macros-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -179,7 +190,7 @@
           },
           {
             "name": "gen_types",
-            "package_key": "gen-types-0.1.34",
+            "package_key": "gen-types-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -189,7 +200,7 @@
           },
           {
             "name": "inventory",
-            "package_key": "inventory-0.3.24",
+            "package_key": "inventory-0.3.25",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -211,7 +222,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -221,7 +232,7 @@
           },
           {
             "name": "thiserror",
-            "package_key": "thiserror-2.0.19",
+            "package_key": "thiserror-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -233,11 +244,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "gen-types-0.1.34": {
+      "gen-types-0.1.59": {
         "runtime_dependencies": [
           {
             "name": "blake3",
-            "package_key": "blake3-1.8.6",
+            "package_key": "blake3-1.8.8",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -259,7 +270,7 @@
           },
           {
             "name": "indexmap",
-            "package_key": "indexmap-2.14.0",
+            "package_key": "indexmap-2.14.2",
             "kind": "normal",
             "features": [
               "serde"
@@ -271,7 +282,7 @@
           },
           {
             "name": "inventory",
-            "package_key": "inventory-0.3.24",
+            "package_key": "inventory-0.3.25",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -293,7 +304,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -303,7 +314,7 @@
           },
           {
             "name": "thiserror",
-            "package_key": "thiserror-2.0.19",
+            "package_key": "thiserror-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -319,7 +330,7 @@
         "runtime_dependencies": [
           {
             "name": "cfg_if",
-            "package_key": "cfg-if-1.0.4",
+            "package_key": "cfg-if-1.0.5",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -329,7 +340,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.189",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -339,7 +350,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.189",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -349,7 +360,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.189",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -359,7 +370,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.189",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -369,7 +380,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.189",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -379,7 +390,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.189",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -389,7 +400,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.189",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -399,7 +410,7 @@
           },
           {
             "name": "libc",
-            "package_key": "libc-0.2.189",
+            "package_key": "libc-0.2.191",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -411,16 +422,16 @@
         "build_dependencies": [],
         "features": []
       },
-      "hashbrown-0.17.1": {
+      "hashbrown-0.17.2": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
       },
-      "indexmap-2.14.0": {
+      "indexmap-2.14.2": {
         "runtime_dependencies": [
           {
             "name": "equivalent",
-            "package_key": "equivalent-1.0.2",
+            "package_key": "equivalent-1.0.3",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -430,7 +441,7 @@
           },
           {
             "name": "hashbrown",
-            "package_key": "hashbrown-0.17.1",
+            "package_key": "hashbrown-0.17.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": false,
@@ -456,12 +467,12 @@
           "std"
         ]
       },
-      "inventory-0.3.24": {
+      "inventory-0.3.25": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
       },
-      "itoa-1.0.18": {
+      "itoa-1.0.19": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -470,7 +481,7 @@
         "runtime_dependencies": [
           {
             "name": "indexmap",
-            "package_key": "indexmap-2.14.0",
+            "package_key": "indexmap-2.14.2",
             "kind": "normal",
             "features": [
               "serde"
@@ -504,7 +515,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -514,7 +525,7 @@
           },
           {
             "name": "thiserror",
-            "package_key": "thiserror-2.0.19",
+            "package_key": "thiserror-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -530,7 +541,7 @@
         "runtime_dependencies": [
           {
             "name": "blake3",
-            "package_key": "blake3-1.8.6",
+            "package_key": "blake3-1.8.8",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -540,7 +551,7 @@
           },
           {
             "name": "indexmap",
-            "package_key": "indexmap-2.14.0",
+            "package_key": "indexmap-2.14.2",
             "kind": "normal",
             "features": [
               "serde"
@@ -624,7 +635,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -644,7 +655,7 @@
           },
           {
             "name": "thiserror",
-            "package_key": "thiserror-2.0.19",
+            "package_key": "thiserror-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -660,7 +671,7 @@
         "runtime_dependencies": [
           {
             "name": "indexmap",
-            "package_key": "indexmap-2.14.0",
+            "package_key": "indexmap-2.14.2",
             "kind": "normal",
             "features": [
               "serde"
@@ -700,7 +711,7 @@
         "runtime_dependencies": [
           {
             "name": "indexmap",
-            "package_key": "indexmap-2.14.0",
+            "package_key": "indexmap-2.14.2",
             "kind": "normal",
             "features": [
               "serde"
@@ -724,7 +735,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [
               "preserve_order"
@@ -746,7 +757,7 @@
           },
           {
             "name": "thiserror",
-            "package_key": "thiserror-2.0.19",
+            "package_key": "thiserror-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -762,7 +773,7 @@
         "runtime_dependencies": [
           {
             "name": "indexmap",
-            "package_key": "indexmap-2.14.0",
+            "package_key": "indexmap-2.14.2",
             "kind": "normal",
             "features": [
               "serde"
@@ -826,7 +837,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -836,7 +847,7 @@
           },
           {
             "name": "thiserror",
-            "package_key": "thiserror-2.0.19",
+            "package_key": "thiserror-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -852,7 +863,7 @@
         "runtime_dependencies": [
           {
             "name": "indexmap",
-            "package_key": "indexmap-2.14.0",
+            "package_key": "indexmap-2.14.2",
             "kind": "normal",
             "features": [
               "serde"
@@ -906,7 +917,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -916,7 +927,7 @@
           },
           {
             "name": "thiserror",
-            "package_key": "thiserror-2.0.19",
+            "package_key": "thiserror-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -932,7 +943,7 @@
         "runtime_dependencies": [
           {
             "name": "indexmap",
-            "package_key": "indexmap-2.14.0",
+            "package_key": "indexmap-2.14.2",
             "kind": "normal",
             "features": [
               "serde"
@@ -966,7 +977,7 @@
           },
           {
             "name": "thiserror",
-            "package_key": "thiserror-2.0.19",
+            "package_key": "thiserror-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -994,7 +1005,7 @@
           },
           {
             "name": "thiserror",
-            "package_key": "thiserror-2.0.19",
+            "package_key": "thiserror-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1006,7 +1017,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "libc-0.2.189": {
+      "libc-0.2.191": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
@@ -1014,11 +1025,11 @@
           "std"
         ]
       },
-      "magma-config-0.1.20": {
+      "magma-config-0.1.48": {
         "runtime_dependencies": [
           {
             "name": "magma_types",
-            "package_key": "magma-types-0.1.20",
+            "package_key": "magma-types-0.1.48",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1040,7 +1051,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1050,7 +1061,7 @@
           },
           {
             "name": "thiserror",
-            "package_key": "thiserror-2.0.19",
+            "package_key": "thiserror-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1072,11 +1083,11 @@
         "build_dependencies": [],
         "features": []
       },
-      "magma-lava-0.2.7": {
+      "magma-lava-0.3.0": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
-            "package_key": "indexmap-2.14.0",
+            "package_key": "indexmap-2.14.2",
             "kind": "normal",
             "features": [
               "serde"
@@ -1138,7 +1149,7 @@
           },
           {
             "name": "magma_config",
-            "package_key": "magma-config-0.1.20",
+            "package_key": "magma-config-0.1.48",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1160,7 +1171,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1170,7 +1181,7 @@
           },
           {
             "name": "thiserror",
-            "package_key": "thiserror-2.0.19",
+            "package_key": "thiserror-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1182,7 +1193,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "magma-types-0.1.20": {
+      "magma-types-0.1.48": {
         "runtime_dependencies": [
           {
             "name": "chrono",
@@ -1198,7 +1209,7 @@
           },
           {
             "name": "gen_platform",
-            "package_key": "gen-platform-0.1.34",
+            "package_key": "gen-platform-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1208,7 +1219,7 @@
           },
           {
             "name": "gen_types",
-            "package_key": "gen-types-0.1.34",
+            "package_key": "gen-types-0.1.59",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1242,7 +1253,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1252,7 +1263,7 @@
           },
           {
             "name": "thiserror",
-            "package_key": "thiserror-2.0.19",
+            "package_key": "thiserror-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1262,7 +1273,7 @@
           },
           {
             "name": "uuid",
-            "package_key": "uuid-1.24.0",
+            "package_key": "uuid-1.29.3",
             "kind": "normal",
             "features": [
               "serde",
@@ -1311,7 +1322,7 @@
           "std"
         ]
       },
-      "pin-project-lite-0.2.17": {
+      "pin-project-lite-0.2.18": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -1320,7 +1331,7 @@
         "runtime_dependencies": [
           {
             "name": "unicode_ident",
-            "package_key": "unicode-ident-1.0.24",
+            "package_key": "unicode-ident-1.0.27",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1353,6 +1364,11 @@
           "default",
           "proc-macro"
         ]
+      },
+      "rustversion-1.0.23": {
+        "runtime_dependencies": [],
+        "build_dependencies": [],
+        "features": []
       },
       "ryu-1.0.23": {
         "runtime_dependencies": [],
@@ -1395,7 +1411,7 @@
           },
           {
             "name": "serde_json",
-            "package_key": "serde_json-1.0.151",
+            "package_key": "serde_json-1.0.154",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1496,6 +1512,7 @@
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": [
+          "alloc",
           "result",
           "std"
         ]
@@ -1528,7 +1545,7 @@
           },
           {
             "name": "syn",
-            "package_key": "syn-3.0.3",
+            "package_key": "syn-3.0.10",
             "kind": "normal",
             "features": [
               "clone-impls",
@@ -1589,21 +1606,31 @@
         "build_dependencies": [],
         "features": []
       },
-      "serde_json-1.0.151": {
+      "serde_json-1.0.154": {
         "runtime_dependencies": [
           {
-            "name": "indexmap",
-            "package_key": "indexmap-2.14.0",
+            "name": "foldhash",
+            "package_key": "foldhash-0.2.0",
             "kind": "normal",
             "features": [],
-            "uses_default_features": true,
+            "uses_default_features": false,
+            "optional": true,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "indexmap",
+            "package_key": "indexmap-2.14.2",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": false,
             "optional": true,
             "target": null,
             "tree": "target"
           },
           {
             "name": "itoa",
-            "package_key": "itoa-1.0.18",
+            "package_key": "itoa-1.0.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1644,6 +1671,7 @@
         ],
         "build_dependencies": [],
         "features": [
+          "alloc",
           "default",
           "indexmap",
           "preserve_order",
@@ -1654,7 +1682,7 @@
         "runtime_dependencies": [
           {
             "name": "indexmap",
-            "package_key": "indexmap-2.14.0",
+            "package_key": "indexmap-2.14.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1664,7 +1692,7 @@
           },
           {
             "name": "itoa",
-            "package_key": "itoa-1.0.18",
+            "package_key": "itoa-1.0.19",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1738,7 +1766,7 @@
           },
           {
             "name": "unicode_ident",
-            "package_key": "unicode-ident-1.0.24",
+            "package_key": "unicode-ident-1.0.27",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1757,11 +1785,10 @@
           "parsing",
           "printing",
           "proc-macro",
-          "visit",
           "visit-mut"
         ]
       },
-      "syn-3.0.3": {
+      "syn-3.0.10": {
         "runtime_dependencies": [
           {
             "name": "proc_macro2",
@@ -1785,7 +1812,7 @@
           },
           {
             "name": "unicode_ident",
-            "package_key": "unicode-ident-1.0.24",
+            "package_key": "unicode-ident-1.0.27",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1799,16 +1826,20 @@
           "clone-impls",
           "default",
           "derive",
+          "extra-traits",
+          "full",
           "parsing",
           "printing",
-          "proc-macro"
+          "proc-macro",
+          "visit",
+          "visit-mut"
         ]
       },
-      "thiserror-2.0.19": {
+      "thiserror-2.0.21": {
         "runtime_dependencies": [
           {
             "name": "thiserror_impl",
-            "package_key": "thiserror-impl-2.0.19",
+            "package_key": "thiserror-impl-2.0.21",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1823,7 +1854,7 @@
           "std"
         ]
       },
-      "thiserror-impl-2.0.19": {
+      "thiserror-impl-2.0.21": {
         "runtime_dependencies": [
           {
             "name": "proc_macro2",
@@ -1847,7 +1878,7 @@
           },
           {
             "name": "syn",
-            "package_key": "syn-3.0.3",
+            "package_key": "syn-3.0.10",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1863,7 +1894,7 @@
         "runtime_dependencies": [
           {
             "name": "pin_project_lite",
-            "package_key": "pin-project-lite-0.2.17",
+            "package_key": "pin-project-lite-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1963,7 +1994,7 @@
           "std"
         ]
       },
-      "unicode-ident-1.0.24": {
+      "unicode-ident-1.0.27": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -1973,7 +2004,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "uuid-1.24.0": {
+      "uuid-1.29.3": {
         "runtime_dependencies": [
           {
             "name": "getrandom",
@@ -1982,7 +2013,7 @@
             "features": [],
             "uses_default_features": true,
             "optional": true,
-            "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))",
+            "target": "cfg(not(all(target_family = \"wasm\", any(target_os = \"unknown\", target_os = \"none\"))))",
             "tree": "target"
           },
           {
@@ -2014,21 +2045,11 @@
     "targets": {
       "aarch64-apple-darwin": {
         "overrides": {
-          "blake3-1.8.6": {
+          "blake3-1.8.8": {
             "runtime_dependencies": [
               {
-                "name": "arrayref",
-                "package_key": "arrayref-0.3.9",
-                "kind": "normal",
-                "features": [],
-                "uses_default_features": true,
-                "optional": false,
-                "target": null,
-                "tree": "target"
-              },
-              {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -2038,7 +2059,7 @@
               },
               {
                 "name": "cfg_if",
-                "package_key": "cfg-if-1.0.4",
+                "package_key": "cfg-if-1.0.5",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -2048,7 +2069,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -2060,7 +2081,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.4.1",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -2104,21 +2125,11 @@
       },
       "aarch64-unknown-linux-gnu": {
         "overrides": {
-          "blake3-1.8.6": {
+          "blake3-1.8.8": {
             "runtime_dependencies": [
               {
-                "name": "arrayref",
-                "package_key": "arrayref-0.3.9",
-                "kind": "normal",
-                "features": [],
-                "uses_default_features": true,
-                "optional": false,
-                "target": null,
-                "tree": "target"
-              },
-              {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -2128,7 +2139,7 @@
               },
               {
                 "name": "cfg_if",
-                "package_key": "cfg-if-1.0.4",
+                "package_key": "cfg-if-1.0.5",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -2138,7 +2149,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -2150,7 +2161,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.4.1",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -2175,21 +2186,11 @@
       },
       "aarch64-unknown-linux-musl": {
         "overrides": {
-          "blake3-1.8.6": {
+          "blake3-1.8.8": {
             "runtime_dependencies": [
               {
-                "name": "arrayref",
-                "package_key": "arrayref-0.3.9",
-                "kind": "normal",
-                "features": [],
-                "uses_default_features": true,
-                "optional": false,
-                "target": null,
-                "tree": "target"
-              },
-              {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -2199,7 +2200,7 @@
               },
               {
                 "name": "cfg_if",
-                "package_key": "cfg-if-1.0.4",
+                "package_key": "cfg-if-1.0.5",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -2209,7 +2210,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -2221,7 +2222,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.4.1",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -2246,21 +2247,11 @@
       },
       "x86_64-apple-darwin": {
         "overrides": {
-          "blake3-1.8.6": {
+          "blake3-1.8.8": {
             "runtime_dependencies": [
               {
-                "name": "arrayref",
-                "package_key": "arrayref-0.3.9",
-                "kind": "normal",
-                "features": [],
-                "uses_default_features": true,
-                "optional": false,
-                "target": null,
-                "tree": "target"
-              },
-              {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -2270,7 +2261,7 @@
               },
               {
                 "name": "cfg_if",
-                "package_key": "cfg-if-1.0.4",
+                "package_key": "cfg-if-1.0.5",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -2280,7 +2271,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -2290,7 +2281,7 @@
               },
               {
                 "name": "cpufeatures",
-                "package_key": "cpufeatures-0.3.0",
+                "package_key": "cpufeatures-0.3.1",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -2302,7 +2293,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.4.1",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -2324,7 +2315,7 @@
               "link"
             ]
           },
-          "cpufeatures-0.3.0": {
+          "cpufeatures-0.3.1": {
             "runtime_dependencies": [],
             "build_dependencies": [],
             "features": []
@@ -2351,21 +2342,11 @@
       },
       "x86_64-unknown-linux-gnu": {
         "overrides": {
-          "blake3-1.8.6": {
+          "blake3-1.8.8": {
             "runtime_dependencies": [
               {
-                "name": "arrayref",
-                "package_key": "arrayref-0.3.9",
-                "kind": "normal",
-                "features": [],
-                "uses_default_features": true,
-                "optional": false,
-                "target": null,
-                "tree": "target"
-              },
-              {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -2375,7 +2356,7 @@
               },
               {
                 "name": "cfg_if",
-                "package_key": "cfg-if-1.0.4",
+                "package_key": "cfg-if-1.0.5",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -2385,7 +2366,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -2395,7 +2376,7 @@
               },
               {
                 "name": "cpufeatures",
-                "package_key": "cpufeatures-0.3.0",
+                "package_key": "cpufeatures-0.3.1",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -2407,7 +2388,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.4.1",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -2421,7 +2402,7 @@
               "std"
             ]
           },
-          "cpufeatures-0.3.0": {
+          "cpufeatures-0.3.1": {
             "runtime_dependencies": [],
             "build_dependencies": [],
             "features": []
@@ -2437,21 +2418,11 @@
       },
       "x86_64-unknown-linux-musl": {
         "overrides": {
-          "blake3-1.8.6": {
+          "blake3-1.8.8": {
             "runtime_dependencies": [
               {
-                "name": "arrayref",
-                "package_key": "arrayref-0.3.9",
-                "kind": "normal",
-                "features": [],
-                "uses_default_features": true,
-                "optional": false,
-                "target": null,
-                "tree": "target"
-              },
-              {
                 "name": "arrayvec",
-                "package_key": "arrayvec-0.7.8",
+                "package_key": "arrayvec-0.7.9",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -2461,7 +2432,7 @@
               },
               {
                 "name": "cfg_if",
-                "package_key": "cfg-if-1.0.4",
+                "package_key": "cfg-if-1.0.5",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -2471,7 +2442,7 @@
               },
               {
                 "name": "constant_time_eq",
-                "package_key": "constant_time_eq-0.4.2",
+                "package_key": "constant_time_eq-0.6.2",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": false,
@@ -2481,7 +2452,7 @@
               },
               {
                 "name": "cpufeatures",
-                "package_key": "cpufeatures-0.3.0",
+                "package_key": "cpufeatures-0.3.1",
                 "kind": "normal",
                 "features": [],
                 "uses_default_features": true,
@@ -2493,7 +2464,7 @@
             "build_dependencies": [
               {
                 "name": "cc",
-                "package_key": "cc-1.4.1",
+                "package_key": "cc-1.12.0",
                 "kind": "build",
                 "features": [],
                 "uses_default_features": true,
@@ -2507,7 +2478,7 @@
               "std"
             ]
           },
-          "cpufeatures-0.3.0": {
+          "cpufeatures-0.3.1": {
             "runtime_dependencies": [],
             "build_dependencies": [],
             "features": []
@@ -2524,73 +2495,74 @@
     }
   },
   "per_crate": {
-    "arrayref-0.3.9": {
-      "edition": "2015"
-    },
-    "arrayvec-0.7.8": {
+    "arrayvec-0.7.9": {
       "edition": "2018"
     },
     "autocfg-1.5.1": {
       "edition": "2015"
     },
-    "blake3-1.8.6": {
+    "blake3-1.8.8": {
       "edition": "2024",
       "build_script": "build.rs"
     },
-    "cc-1.4.1": {
+    "cc-1.12.0": {
       "edition": "2021"
     },
-    "cfg-if-1.0.4": {
+    "cfg-if-1.0.5": {
       "edition": "2018"
     },
     "chrono-0.4.45": {
       "edition": "2021"
     },
-    "constant_time_eq-0.4.2": {
-      "edition": "2024"
+    "constant_time_eq-0.6.2": {
+      "edition": "2021",
+      "build_script": "build.rs"
     },
     "core-foundation-sys-0.8.7": {
       "edition": "2018"
     },
-    "cpufeatures-0.3.0": {
+    "cpufeatures-0.3.1": {
       "edition": "2024"
     },
     "dyn-clone-1.0.20": {
       "edition": "2018"
     },
-    "equivalent-1.0.2": {
+    "equivalent-1.0.3": {
       "edition": "2015"
     },
-    "find-msvc-tools-0.1.10": {
+    "find-msvc-tools-0.1.16": {
       "edition": "2021"
     },
-    "gen-macros-0.1.34": {
+    "foldhash-0.2.0": {
+      "edition": "2021"
+    },
+    "gen-macros-0.1.59": {
       "edition": "2024",
       "proc_macro": true
     },
-    "gen-platform-0.1.34": {
+    "gen-platform-0.1.59": {
       "edition": "2024"
     },
-    "gen-types-0.1.34": {
+    "gen-types-0.1.59": {
       "edition": "2024"
     },
     "getrandom-0.4.3": {
       "edition": "2024",
       "build_script": "build.rs"
     },
-    "hashbrown-0.17.1": {
+    "hashbrown-0.17.2": {
       "edition": "2024"
     },
     "iana-time-zone-0.1.65": {
       "edition": "2021"
     },
-    "indexmap-2.14.0": {
+    "indexmap-2.14.2": {
       "edition": "2024"
     },
-    "inventory-0.3.24": {
+    "inventory-0.3.25": {
       "edition": "2021"
     },
-    "itoa-1.0.18": {
+    "itoa-1.0.19": {
       "edition": "2021"
     },
     "lava-arch-0.2.6": {
@@ -2627,21 +2599,21 @@
     "lava-types-0.1.2": {
       "edition": "2024"
     },
-    "libc-0.2.189": {
+    "libc-0.2.191": {
       "edition": "2021",
       "build_script": "build.rs"
     },
-    "magma-config-0.1.20": {
+    "magma-config-0.1.48": {
       "edition": "2024"
     },
-    "magma-lava-0.2.7": {
+    "magma-lava-0.3.0": {
       "edition": "2024",
       "lib_target": {
         "name": "magma_lava",
         "path": "src/lib.rs"
       }
     },
-    "magma-types-0.1.20": {
+    "magma-types-0.1.48": {
       "edition": "2024"
     },
     "memchr-2.8.3": {
@@ -2654,7 +2626,7 @@
     "once_cell-1.21.4": {
       "edition": "2021"
     },
-    "pin-project-lite-0.2.17": {
+    "pin-project-lite-0.2.18": {
       "edition": "2018"
     },
     "proc-macro2-1.0.107": {
@@ -2664,6 +2636,11 @@
     "quote-1.0.47": {
       "edition": "2021",
       "build_script": "build.rs"
+    },
+    "rustversion-1.0.23": {
+      "edition": "2018",
+      "proc_macro": true,
+      "build_script": "build/build.rs"
     },
     "ryu-1.0.23": {
       "edition": "2021"
@@ -2695,7 +2672,7 @@
         "path": "lib.rs"
       }
     },
-    "serde_json-1.0.151": {
+    "serde_json-1.0.154": {
       "edition": "2021",
       "build_script": "build.rs"
     },
@@ -2708,14 +2685,14 @@
     "syn-2.0.119": {
       "edition": "2021"
     },
-    "syn-3.0.3": {
+    "syn-3.0.10": {
       "edition": "2021"
     },
-    "thiserror-2.0.19": {
+    "thiserror-2.0.21": {
       "edition": "2021",
       "build_script": "build.rs"
     },
-    "thiserror-impl-2.0.19": {
+    "thiserror-impl-2.0.21": {
       "edition": "2021",
       "proc_macro": true
     },
@@ -2729,7 +2706,7 @@
     "tracing-core-0.1.36": {
       "edition": "2018"
     },
-    "unicode-ident-1.0.24": {
+    "unicode-ident-1.0.27": {
       "edition": "2021"
     },
     "unsafe-libyaml-norway-0.2.15": {
@@ -2745,7 +2722,7 @@
         }
       ]
     },
-    "uuid-1.24.0": {
+    "uuid-1.29.3": {
       "edition": "2021"
     },
     "zmij-1.0.23": {
